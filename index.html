@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panzer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin: 1rem 0;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 0.5rem 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .container {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 3px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+            margin-top: 1rem;
+        }
+
+        .button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Panzer</h1>
+    </header>
+
+    <nav>
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#services">Layanan</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+
+    <main>
+        <section class="container" id="home">
+            <h2>Selamat Datang</h2>
+            <p>Ini adalah halaman dasar HTML untuk proyek Panzer. Anda dapat menyesuaikan konten dan desain sesuai kebutuhan Anda.</p>
+            <a href="#" class="button">Pelajari Lebih Lanjut</a>
+        </section>
+
+        <section class="container" id="about">
+            <h2>Tentang Kami</h2>
+            <p>Panzer adalah proyek yang dirancang untuk memberikan solusi terbaik. Dengan fitur-fitur canggih dan desain yang modern, kami siap membantu Anda mencapai tujuan.</p>
+        </section>
+
+        <section class="container" id="services">
+            <h2>Layanan Kami</h2>
+            <p>Kami menyediakan berbagai layanan unggulan untuk memenuhi kebutuhan bisnis Anda:</p>
+            <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                <li>Konsultasi profesional</li>
+                <li>Dukungan teknis 24/7</li>
+                <li>Solusi khusus</li>
+                <li>Pelatihan dan pengembangan</li>
+            </ul>
+        </section>
+
+        <section class="container" id="contact">
+            <h2>Hubungi Kami</h2>
+            <p>Tertarik dengan layanan kami? Silakan hubungi kami untuk informasi lebih lanjut.</p>
+            <a href="mailto:info@panzer.com" class="button">Kirim Email</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Panzer. Semua hak dilindungi.</p>
+    </footer>
+</body>
+</html>
